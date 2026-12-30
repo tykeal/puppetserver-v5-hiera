@@ -40,6 +40,7 @@ acme::certificate::use_profile: dnsmadeeasy
 
 # disable OSCP stapling as LE no longer supports it
 acme::ocsp_must_staple: false
+acme::request::ocsp_must_staple: false
 
 # common hosts config
 hosts::enable_ipv6_localhost: true
